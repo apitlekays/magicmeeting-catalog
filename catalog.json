@@ -1,0 +1,62 @@
+[
+  {
+    "id": "ru-gigaam-v3",
+    "lang": "ru",
+    "covers": ["ru"],
+    "display": "Russian — GigaAM v3",
+    "backend": "nemo",
+    "license": "MIT",
+    "total_bytes": 229343109,
+    "assets": [
+      {
+        "url": "https://huggingface.co/csukuangfj/sherpa-onnx-nemo-transducer-giga-am-v3-russian-2025-12-16/resolve/main/encoder.int8.onnx",
+        "filename": "encoder.onnx",
+        "sha256": "0ec54e5f130a91c0f228d21795ede10b31c992a1f73e45dcd827e843a71a9b50",
+        "bytes": 224570814
+      },
+      {
+        "url": "https://huggingface.co/csukuangfj/sherpa-onnx-nemo-transducer-giga-am-v3-russian-2025-12-16/resolve/main/decoder.onnx",
+        "filename": "decoder.onnx",
+        "sha256": "5d1cfef155d8e07f213bd2f3229b5f6c5c29355c7fa5c1b9eb62cb1925725254",
+        "bytes": 3331651
+      },
+      {
+        "url": "https://huggingface.co/csukuangfj/sherpa-onnx-nemo-transducer-giga-am-v3-russian-2025-12-16/resolve/main/joiner.onnx",
+        "filename": "joiner.onnx",
+        "sha256": "fd1d02f45c2ad3d6b67cc149811ad794ab4b020ed49a0a9e2790a8619d1cddd8",
+        "bytes": 1440448
+      },
+      {
+        "url": "https://huggingface.co/csukuangfj/sherpa-onnx-nemo-transducer-giga-am-v3-russian-2025-12-16/resolve/main/tokens.txt",
+        "filename": "tokens.txt",
+        "sha256": "17cc514451bcceac9c280068c71502f8448f99e9fb1456b8d0761651fd0392f2",
+        "bytes": 196
+      }
+    ],
+    "notes": "GigaAM v3 (NeMo transducer). Beats general Whisper on real Russian audio by a landslide (Golos WER 2.4 vs 19.0). MIT, ~230 MB, runtime-validated."
+  },
+  {
+    "id": "indic-dolphin-small",
+    "lang": "hi",
+    "covers": ["hi", "bn", "ta", "te", "ur"],
+    "display": "Indic (Hindi/Bengali/Tamil/Telugu/Urdu) — Dolphin small",
+    "backend": "dolphin",
+    "license": "Apache-2.0",
+    "total_bytes": 821450281,
+    "assets": [
+      {
+        "url": "https://huggingface.co/csukuangfj/sherpa-onnx-dolphin-small-ctc-multi-lang-2025-04-02/resolve/main/model.onnx",
+        "filename": "model.onnx",
+        "sha256": "72eedbd3a2199c1d92011a8c21328e54646e7323e0cf282220283b9cd9b2c7fa",
+        "bytes": 820945619
+      },
+      {
+        "url": "https://huggingface.co/csukuangfj/sherpa-onnx-dolphin-small-ctc-multi-lang-2025-04-02/resolve/main/tokens.txt",
+        "filename": "tokens.txt",
+        "sha256": "c3788261a51df1899ea4b210b552cd42139204de72c0ad60f6cebb199078872e",
+        "bytes": 504662
+      }
+    ],
+    "notes": "Dolphin small CTC — one model covers Hindi/Bengali/Tamil/Telugu/Urdu (and 35+ more Eastern languages). Beats general Whisper head-to-head where Whisper nearly fails: Telugu WER 94.6→46.2, Bengali 71.0→17.9, Urdu 25.8→11.7. Apache-2.0, ~821 MB, runtime-validated."
+  }
+]
